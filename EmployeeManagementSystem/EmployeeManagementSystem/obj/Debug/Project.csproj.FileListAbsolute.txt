@@ -1,0 +1,7 @@
+C:\Users\awadhesh.chouhan\OneDrive - Acuvate Software Private Limited\practice\C#programs\c#-class-24-04-2026\EmployeeManagementSystem\EmployeeManagementSystem\obj\Debug\Project.csproj.AssemblyReference.cache
+C:\Users\awadhesh.chouhan\OneDrive - Acuvate Software Private Limited\practice\C#programs\c#-class-24-04-2026\EmployeeManagementSystem\EmployeeManagementSystem\obj\Debug\Project.csproj.CoreCompileInputs.cache
+C:\Users\awadhesh.chouhan\OneDrive - Acuvate Software Private Limited\practice\C#programs\c#-class-24-04-2026\EmployeeManagementSystem\EmployeeManagementSystem\bin\Debug\EmployeeManagementSystem.exe.config
+C:\Users\awadhesh.chouhan\OneDrive - Acuvate Software Private Limited\practice\C#programs\c#-class-24-04-2026\EmployeeManagementSystem\EmployeeManagementSystem\bin\Debug\EmployeeManagementSystem.exe
+C:\Users\awadhesh.chouhan\OneDrive - Acuvate Software Private Limited\practice\C#programs\c#-class-24-04-2026\EmployeeManagementSystem\EmployeeManagementSystem\bin\Debug\EmployeeManagementSystem.pdb
+C:\Users\awadhesh.chouhan\OneDrive - Acuvate Software Private Limited\practice\C#programs\c#-class-24-04-2026\EmployeeManagementSystem\EmployeeManagementSystem\obj\Debug\EmployeeManagementSystem.exe
+C:\Users\awadhesh.chouhan\OneDrive - Acuvate Software Private Limited\practice\C#programs\c#-class-24-04-2026\EmployeeManagementSystem\EmployeeManagementSystem\obj\Debug\EmployeeManagementSystem.pdb

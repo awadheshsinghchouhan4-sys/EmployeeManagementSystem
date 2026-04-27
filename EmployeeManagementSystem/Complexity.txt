@@ -1,0 +1,75 @@
+﻿Complexity Analysis
+ 
+1. Bubble Sort
+ 
+* Best Case: O(n)
+ Occurs when the array is already sorted. With an optimized version (using a flag), no swaps are needed, so only one pass is required.
+ 
+* Worst Case: O(n²)
+ Occurs when the array is in reverse order. Maximum number of comparisons and swaps are performed.
+ 
+---
+ 
+### 2. Selection Sort
+ 
+* Best Case: O(n²)
+* Worst Case: O(n²)
+ 
+Selection sort always scans the remaining elements to find the minimum, regardless of the initial order. Hence, time complexity remains the same in all cases.
+ 
+---
+ 
+### 3. Quick Sort
+ 
+* Best Case: O(n log n)
+ Occurs when the pivot divides the array into two equal halves at each step.
+ 
+* Worst Case: O(n²)
+ Occurs when the pivot is always the smallest or largest element, such as in an already sorted array with poor pivot selection.
+ 
+---
+ 
+### 4. Find Nth Largest Element
+ 
+* Using Sorting:
+ 
+ * Best Case: O(n log n)
+ * Worst Case: O(n log n)
+   The complexity depends on the sorting algorithm used (e.g., Quick Sort).
+ 
+* Using optimized selection approach (not required here):
+ 
+ * Best Case: O(n)
+ * Worst Case: O(n²)
+ 
+---
+ 
+### 5. Find Duplicate Names
+ 
+* Using Nested Loops:
+ 
+ * Best Case: O(n²)
+ * Worst Case: O(n²)
+   Each element is compared with every other element.
+ 
+* Using Hashing (optimized approach):
+ 
+ * Best Case: O(n)
+ * Worst Case: O(n)
+ 
+---
+ 
+## Summary Table
+ 
+| Algorithm / Problem     | Best Case  | Worst Case |
+| ------------------------ | ---------- | ---------- |
+| Bubble Sort             | O(n)       | O(n²)      |
+| Selection Sort          | O(n²)      | O(n²)      |
+| Quick Sort              | O(n log n) | O(n²)      |
+| Nth Largest (Sorting)   | O(n log n) | O(n log n) |
+| Duplicates (Nested Loop) | O(n²)      | O(n²)      |
+ 
+---
+ 
+
+ 
